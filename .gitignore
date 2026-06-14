@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+*.log
+public/assets/videos/*.mp4
+public/assets/videos/*.mov
+public/assets/videos/*.webm
